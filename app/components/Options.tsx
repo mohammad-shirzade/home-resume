@@ -1,10 +1,3 @@
-
-
-
-export default function Option(){
-    return(
-<div>
-    
-</div>
-    );
+export default function Option() {
+  return <div></div>;
 }
