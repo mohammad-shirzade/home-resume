@@ -1,13 +1,12 @@
-"use client";
 import Image from "next/image";
 import Note from "./components/Description";
 import LeftNote from "./components/Records";
 import PersonalInfo from "./components/Information";
+import Option from "./components/Options";
 export default function Home() {
   return (
     <div className="bg-zinc-900 min-h-screen flex flex-col">
-      {/* بخش بالایی (عکس پس‌زمینه) */}
-      <div className="relative">
+      <div>
         <img
           src="/Image/black.jpeg"
           alt="background"
@@ -21,26 +20,30 @@ export default function Home() {
             className="rounded-full ml-20"
             width={120}
           />
-          <h2 className="text-xl font-bold text-center mt-5 mb-8">Mohammad Shirzade</h2>
-        <hr /><hr />
-        <PersonalInfo line1="Dob:  2006/9/7" line2="Marital status: Single" line3="military service:  Studying" />
-        <br />
-        <PersonalInfo line1="Email: morfin123456abc@gmail.com" line2="phone: 09922908224" line3="location: Ardabil, Iran"/>
-
-
-
-
-
-        
-        
+          <h2 className="text-xl font-bold text-center mt-5 mb-8">
+            Mohammad Shirzade
+          </h2>
+          <hr />
+          <hr />
+          <PersonalInfo
+            line1="Dob:  2006/9/7"
+            line2="Marital status: Single"
+            line3="military service:  Studying"
+          />
+          <br />
+          <PersonalInfo
+            line1="Email: morfin123456abc@gmail.com"
+            line2="phone: 09922908224"
+            line3="location: Ardabil, Iran"
+          />
+          <br />
+          <PersonalInfo
+            line1="Resume summary"
+            line2="I am currently studying programming and hope to be able to present beautiful resumes in the not too distant future."
+            line3=""
+          />
+          <Option name1="React" name2="JavaScript" name3="front end" />
         </div>
-        
-
-
-
-
-
-
       </div>
       <div className="flex flex-col md:flex-row flex-1">
         <div className="w-full mr-25 p-6 flex flex-col">
@@ -81,9 +84,7 @@ export default function Home() {
             line4=""
           />
         </div>
-
-        {/* سمت راست زرد (در ادامه همون پروفایل) */}
-        <div className="hidden md:block md:w-1/3"></div>
+        <div className="hidden md:block md:w-1/3 "></div>
       </div>
     </div>
   );
