@@ -1,9 +1,9 @@
 import Image from "next/image";
-import Note from "./components/Description";
-import LeftNote from "./components/Records";
-import PersonalInfo from "./components/Information";
-import Option from "./components/Options";
-export default function Home() {
+import Note from "../components/Description";
+import LeftNote from "../components/Records";
+import PersonalInfo from "../components/Information";
+import Option from "../components/Options";
+export default function home() {
   return (
     <div className="bg-zinc-900 min-h-screen flex flex-col">
       <div>
